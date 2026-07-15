@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Mac OS folder attributes
+.DS_Store
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Experiment outputs and plots
+experiments/*/output/
+experiments/*/plots/
+experiments/*/charts/
+
+# Ignore old root-level charts/outputs if any exist
+charts/
+output/
